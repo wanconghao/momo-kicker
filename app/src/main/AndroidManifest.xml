@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.momo.kicker">
+    
+    <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="34" />
+    
+    <application
+        android:label="陌陌踢人"
+        android:icon="@mipmap/ic_launcher">
+        
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="陌陌聊天室自动踢人" />
+        <meta-data android:name="xposedminversion" android:value="53" />
+        
+        <activity android:name=".MainActivity" android:label="陌陌踢人设置">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
